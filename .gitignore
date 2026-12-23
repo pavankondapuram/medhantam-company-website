@@ -1,0 +1,7 @@
+hive/
+roster-backups/
+palace.lock
+palace.rebuilt-*
+roster.json
+.env
+*.local
