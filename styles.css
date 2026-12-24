@@ -738,8 +738,32 @@ a {
 }
 
 .brand-logo {
-  height: 28px;
+  height: 40px;
   width: auto;
   display: block;
   object-fit: contain;
+}
+
+.footer-logo {
+  height: 40px;
+  width: auto;
+  display: block;
+  object-fit: contain;
+}
+
+.hero {
+  position: relative;
+}
+
+.hero-watermark {
+  position: absolute;
+  right: 2%;
+  top: 50%;
+  transform: translateY(-50%);
+  width: min(360px, 42vw);
+  height: auto;
+  opacity: 0.045;
+  pointer-events: none;
+  user-select: none;
+  z-index: -1;
 }
