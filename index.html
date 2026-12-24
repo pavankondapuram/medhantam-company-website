@@ -83,6 +83,15 @@
           <span class="metric-label">Built for Real Operators</span>
         </div>
       </div>
+      <div class="stack-strip" aria-label="Core AI and Cloud Stack">
+        <span class="stack-label">Built with</span>
+        <span class="stack-pill">Cloudflare</span>
+        <span class="stack-pill">Next.js</span>
+        <span class="stack-pill">Supabase</span>
+        <span class="stack-pill">Gemini / LLM</span>
+        <span class="stack-pill">WebAuthn</span>
+        <span class="stack-pill">Figma API</span>
+      </div>
     </section>
 
     <!-- Studio Thesis -->
@@ -127,6 +136,76 @@
         <p class="section-desc">
           Each product targets a concrete operational bottleneck with domain-accurate workflows.
         </p>
+      </div>
+
+      <!-- Interactive AI Studio Mini-Demo -->
+      <div class="glass-card demo-shell" id="productDemo">
+        <div class="demo-bar">
+          <div class="demo-tabs" role="tablist" aria-label="Product workflow previews">
+            <button type="button" class="demo-tab is-active" role="tab" aria-selected="true" data-demo="gst">GST Flow</button>
+            <button type="button" class="demo-tab" role="tab" aria-selected="false" data-demo="grow">Grow Together Co</button>
+            <button type="button" class="demo-tab" role="tab" aria-selected="false" data-demo="figma">Design Impact Planner</button>
+          </div>
+          <span class="demo-status"><span class="pulse-dot" aria-hidden="true"></span> Live Workflow Preview</span>
+        </div>
+        <div class="demo-body" id="demoBody">
+          <div class="demo-pane is-active" data-pane="gst">
+            <div class="demo-grid">
+              <div class="demo-col">
+                <span class="demo-eyebrow">4-Stage Reconciliation Pipeline</span>
+                <div class="demo-step"><span>01</span> Exact Invoice + GSTIN Match <strong>94.2%</strong></div>
+                <div class="demo-step"><span>02</span> Normalized &amp; Tolerance Match <strong>4.1%</strong></div>
+                <div class="demo-step"><span>03</span> Sec 16(2)(aa) AP Hold Shield <strong>Active</strong></div>
+                <div class="demo-step"><span>04</span> Magic-Link Vendor Resolution <strong>1.7%</strong></div>
+              </div>
+              <pre class="demo-code"><code>{
+  "gstin": "29AABCC1234D1Z5",
+  "gstr2b_status": "RECONCILED",
+  "itc_eligible": "₹ 14,82,400",
+  "ap_payment_hold": false,
+  "vendor_compliance_score": 96
+}</code></pre>
+            </div>
+          </div>
+          <div class="demo-pane" data-pane="grow" hidden>
+            <div class="demo-grid">
+              <div class="demo-col">
+                <span class="demo-eyebrow">Zero-Custody Deal Room</span>
+                <div class="demo-step"><span>01</span> Investor Handle <strong>@silent_oak_42 (Masked)</strong></div>
+                <div class="demo-step"><span>02</span> Promoter <strong>Verified · BLR Commercial ₹8.5 Cr</strong></div>
+                <div class="demo-step"><span>03</span> Neutral Advisor <strong>CA + Legal Assigned</strong></div>
+                <div class="demo-step"><span>04</span> Custody <strong>Off-Platform Direct</strong></div>
+              </div>
+              <pre class="demo-code"><code>{
+  "room": "prop-blr-001",
+  "category": "Bangalore Real Estate (>= 5 Cr)",
+  "participants": ["@silent_oak_42", "Promoter", "Neutral CA"],
+  "realtime_sync": "Supabase RLS",
+  "brokerage_fee": "0%"
+}</code></pre>
+            </div>
+          </div>
+          <div class="demo-pane" data-pane="figma" hidden>
+            <div class="demo-grid">
+              <div class="demo-col">
+                <span class="demo-eyebrow">Dual Heuristic + LLM Engine</span>
+                <div class="demo-step"><span>01</span> Component Tree Scan <strong>428 Nodes / 5 Levels</strong></div>
+                <div class="demo-step"><span>02</span> Interaction Patterns <strong>24+ Detected</strong></div>
+                <div class="demo-step"><span>03</span> PRD Coverage Score <strong>98% Mapped</strong></div>
+                <div class="demo-step"><span>04</span> Export Target <strong>Figma Comments + Jira MD</strong></div>
+              </div>
+              <pre class="demo-code"><code>{
+  "event": "checkout_submit_clicked",
+  "properties": {
+    "payment_method": "string",
+    "cart_value_inr": "number"
+  },
+  "prd_ac_ref": "AC-14",
+  "confidence": 0.97
+}</code></pre>
+            </div>
+          </div>
+        </div>
       </div>
 
       <div class="products-stack">

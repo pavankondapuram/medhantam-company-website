@@ -138,3 +138,51 @@ document.addEventListener("DOMContentLoaded", () => {
   resize();
   draw();
 })();
+
+// Interactive product demo tabs, cursor spotlight, and scroll reveal
+(() => {
+  const tabs = document.querySelectorAll(".demo-tab");
+  const panes = document.querySelectorAll(".demo-pane");
+  tabs.forEach((tab) => {
+    tab.addEventListener("click", () => {
+      const target = tab.dataset.demo;
+      tabs.forEach((t) => {
+        const active = t === tab;
+        t.classList.toggle("is-active", active);
+        t.setAttribute("aria-selected", String(active));
+      });
+      panes.forEach((p) => {
+        const match = p.dataset.pane === target;
+        p.classList.toggle("is-active", match);
+        p.hidden = !match;
+      });
+    });
+  });
+
+  document.querySelectorAll(".glass-card").forEach((card) => {
+    card.addEventListener("mousemove", (e) => {
+      const rect = card.getBoundingClientRect();
+      card.style.setProperty("--mx", `${e.clientX - rect.left}px`);
+      card.style.setProperty("--my", `${e.clientY - rect.top}px`);
+    });
+  });
+
+  const revealEls = document.querySelectorAll(".section-header, .product-card, .approach-step, .demo-shell");
+  if ("IntersectionObserver" in window) {
+    const io = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("is-visible");
+            io.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold: 0.08 }
+    );
+    revealEls.forEach((el) => {
+      el.classList.add("reveal");
+      io.observe(el);
+    });
+  }
+})();
