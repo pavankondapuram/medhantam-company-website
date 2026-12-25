@@ -149,60 +149,72 @@
           <span class="demo-status"><span class="pulse-dot" aria-hidden="true"></span> Live Workflow Preview</span>
         </div>
         <div class="demo-body" id="demoBody">
+          <!-- GST Flow Visual -->
           <div class="demo-pane is-active" data-pane="gst">
-            <div class="demo-grid">
-              <div class="demo-col">
-                <span class="demo-eyebrow">4-Stage Reconciliation Pipeline</span>
-                <div class="demo-step"><span>01</span> Exact Invoice + GSTIN Match <strong>94.2%</strong></div>
-                <div class="demo-step"><span>02</span> Normalized &amp; Tolerance Match <strong>4.1%</strong></div>
-                <div class="demo-step"><span>03</span> Sec 16(2)(aa) AP Hold Shield <strong>Active</strong></div>
-                <div class="demo-step"><span>04</span> Magic-Link Vendor Resolution <strong>1.7%</strong></div>
+            <div class="viz-flow">
+              <div class="viz-node">
+                <span class="viz-tag">Inputs</span>
+                <strong>GSTR-2B + Books</strong>
+                <span class="viz-sub">Auto-ingested</span>
               </div>
-              <pre class="demo-code"><code>{
-  "gstin": "29AABCC1234D1Z5",
-  "gstr2b_status": "RECONCILED",
-  "itc_eligible": "₹ 14,82,400",
-  "ap_payment_hold": false,
-  "vendor_compliance_score": 96
-}</code></pre>
+              <div class="viz-arrow" aria-hidden="true">→</div>
+              <div class="viz-node viz-node-accent">
+                <span class="viz-tag">4-Stage Engine</span>
+                <strong>98.3% Matched</strong>
+                <div class="viz-bar"><span style="width: 98.3%"></span></div>
+              </div>
+              <div class="viz-arrow" aria-hidden="true">→</div>
+              <div class="viz-node">
+                <span class="viz-tag">Sec 16(2)(aa)</span>
+                <strong>AP Hold Shield</strong>
+                <span class="viz-pill viz-pill-green">ITC Protected · VCS 96</span>
+              </div>
             </div>
           </div>
+
+          <!-- Grow Together Co Visual -->
           <div class="demo-pane" data-pane="grow" hidden>
-            <div class="demo-grid">
-              <div class="demo-col">
-                <span class="demo-eyebrow">Zero-Custody Deal Room</span>
-                <div class="demo-step"><span>01</span> Investor Handle <strong>@silent_oak_42 (Masked)</strong></div>
-                <div class="demo-step"><span>02</span> Promoter <strong>Verified · BLR Commercial ₹8.5 Cr</strong></div>
-                <div class="demo-step"><span>03</span> Neutral Advisor <strong>CA + Legal Assigned</strong></div>
-                <div class="demo-step"><span>04</span> Custody <strong>Off-Platform Direct</strong></div>
+            <div class="viz-flow">
+              <div class="viz-node">
+                <span class="viz-tag">Investor</span>
+                <strong>@silent_oak_42</strong>
+                <span class="viz-pill">Identity Masked</span>
               </div>
-              <pre class="demo-code"><code>{
-  "room": "prop-blr-001",
-  "category": "Bangalore Real Estate (>= 5 Cr)",
-  "participants": ["@silent_oak_42", "Promoter", "Neutral CA"],
-  "realtime_sync": "Supabase RLS",
-  "brokerage_fee": "0%"
-}</code></pre>
+              <div class="viz-arrow" aria-hidden="true">⇄</div>
+              <div class="viz-node viz-node-accent">
+                <span class="viz-tag">Deal Room · BLR</span>
+                <strong>₹8.5 Cr Commercial</strong>
+                <span class="viz-sub">Live Realtime Sync</span>
+              </div>
+              <div class="viz-arrow" aria-hidden="true">⇄</div>
+              <div class="viz-node">
+                <span class="viz-tag">Neutral Advisory</span>
+                <strong>CA · CS · Legal</strong>
+                <span class="viz-pill viz-pill-green">0% Brokerage</span>
+              </div>
             </div>
           </div>
+
+          <!-- Design Impact Planner Visual -->
           <div class="demo-pane" data-pane="figma" hidden>
-            <div class="demo-grid">
-              <div class="demo-col">
-                <span class="demo-eyebrow">Dual Heuristic + LLM Engine</span>
-                <div class="demo-step"><span>01</span> Component Tree Scan <strong>428 Nodes / 5 Levels</strong></div>
-                <div class="demo-step"><span>02</span> Interaction Patterns <strong>24+ Detected</strong></div>
-                <div class="demo-step"><span>03</span> PRD Coverage Score <strong>98% Mapped</strong></div>
-                <div class="demo-step"><span>04</span> Export Target <strong>Figma Comments + Jira MD</strong></div>
+            <div class="viz-flow">
+              <div class="viz-node">
+                <span class="viz-tag">Figma Frame</span>
+                <strong>428 UI Nodes</strong>
+                <span class="viz-sub">24+ Patterns Scanned</span>
               </div>
-              <pre class="demo-code"><code>{
-  "event": "checkout_submit_clicked",
-  "properties": {
-    "payment_method": "string",
-    "cart_value_inr": "number"
-  },
-  "prd_ac_ref": "AC-14",
-  "confidence": 0.97
-}</code></pre>
+              <div class="viz-arrow" aria-hidden="true">→</div>
+              <div class="viz-node viz-node-accent">
+                <span class="viz-tag">Heuristic + LLM</span>
+                <strong>checkout_submit_clicked</strong>
+                <div class="viz-bar"><span style="width: 98%"></span></div>
+              </div>
+              <div class="viz-arrow" aria-hidden="true">→</div>
+              <div class="viz-node">
+                <span class="viz-tag">Output</span>
+                <strong>98% PRD Coverage</strong>
+                <span class="viz-pill viz-pill-green">Figma + Jira Ready</span>
+              </div>
             </div>
           </div>
         </div>
